@@ -1,7 +1,6 @@
 ### iskandar qodirov
 
-i build the quiet software real businesses run on: delivery fleets, pharmacy warehouses,
-1C, and the telegram bots in between. tashkent. usually shipping after midnight.
+backends, apps and bots for delivery, warehouses and 1C. tashkent.
 
 **lately**
 
