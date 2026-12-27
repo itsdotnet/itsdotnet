@@ -9,7 +9,10 @@ backends, apps and bots for delivery, warehouses and 1C. tashkent.
 - **inventarizatsiya** · stock counts on a phone. scan the cell, scan the boxes, 1C gets the numbers.
   [try the demo →](https://demo.xatla.uz/)
 - **1C plumbing** · HTTP services and extensions so 1C can talk to web apps, bots and APIs.
-- **ops bots** · a telegram bot that watches my servers and lets me fix things from my phone.
+- **deskpilot** · checks every goods receipt by itself and builds the 1C reports on its own.
+  the results land in telegram, excel files included. python, 1C.
+
+most of this ships as [tamal soft →](https://github.com/tamalsoft)
 
 **tools**
 
