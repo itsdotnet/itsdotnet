@@ -1,21 +1,17 @@
-### iskandar qodirov
+<p align="center">
+  <a href="https://iskandari.com"><img src="card.webp" width="640" alt="Iskandar Qodirov, software developer, Tashkent. iskandari.com, t.me/kodirov_iskandar"></a>
+</p>
 
-backends, apps and bots for delivery, warehouses and 1C. tashkent.
+I work on software for shops, warehouses and delivery, and on the 1C behind it.
 
-**lately**
+- **MilliyMock**: online mock exams. My part is the question bank and the importer that fills it: 2,913 questions from 33 PDF and Word papers so far. [Site](https://milliymock.uz)
+- **Karvon**: delivery. Invoices come from 1C, one press plans the day, and drivers get their trips in Telegram.
+- **Xatla**: stock counting on a phone. Scan the shelf, scan the box, type the number, and 1C has it. [Demo](https://demo.xatla.uz)
+- **Aytpos**: a till that writes the receipt from the seller’s voice and keeps selling without internet. [Demo](https://demo.aytpos.uz)
+- **Deskpilot**: finds every new goods receipt in 1C, runs seven checks on it and reports to Telegram.
 
-- **karvon** · delivery platform. trips on a live map, a driver app inside telegram, invoices straight from 1C.
-  .NET 10, PostgreSQL, React 19. 364 API tests, and it deploys itself once CI is green.
-- **inventarizatsiya** · stock counts on a phone. scan the cell, scan the boxes, 1C gets the numbers.
-  [try the demo →](https://demo.xatla.uz/)
-- **1C plumbing** · HTTP services and extensions so 1C can talk to web apps, bots and APIs.
-- **deskpilot** · checks every goods receipt by itself and builds the 1C reports on its own.
-  the results land in telegram, excel files included. python, 1C.
+Karvon, Xatla and Aytpos are team work at [Tamal Soft](https://github.com/tamalsoft).
 
-most of this ships as [tamal soft →](https://github.com/tamalsoft)
+C#, .NET, 1C, PostgreSQL, TypeScript, React, Vue, Python, Linux.
 
-**tools**
-
-<img src="https://skillicons.dev/icons?i=dotnet,cs,ts,react,postgres,py,docker,linux,nginx,githubactions&perline=10" height="40" alt=".NET, C#, TypeScript, React, PostgreSQL, Python, Docker, Linux, nginx, GitHub Actions">
-
-<sub>the 2022–23 stuff is archived. that's where i learned.</sub>
+[CV](https://iskandari.com/cv/) · [Telegram](https://t.me/kodirov_iskandar) · [LinkedIn](https://www.linkedin.com/in/itsdotnet)
